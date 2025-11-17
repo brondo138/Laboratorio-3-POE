@@ -1,0 +1,255 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\forms\\frmregistrarproductocmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\forms\\frmregistrarproductocmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\laboratorio3inventario\\forms\\frmregistrarproductocmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\forms\\frmregistrarproductocmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\laboratorio3inventario\\forms\\frmregistrarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\forms\\frmregistrarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\laboratorio3inventario\\forms\\frmregistrarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\forms\\frmregistrarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\laboratorio3inventario\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\data\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\data\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\helpers\\encriptador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\helpers\\encriptador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\data\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\data\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|c:\\users\\alex\\documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\laboratorio3inventario\\laboratorio3inventario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B85F03B4-84CD-4323-954C-3D475DDAC3E8}|Laboratorio3Inventario\\Laboratorio3Inventario.csproj|solutionrelative:laboratorio3inventario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmRegistrarProducto.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmRegistrarProducto.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Forms\\frmRegistrarProducto.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmRegistrarProducto.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Forms\\frmRegistrarProducto.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAkwHwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:26:36.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmRegistrarProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmRegistrarProducto.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Forms\\frmRegistrarProducto.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmRegistrarProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Laboratorio3Inventario\\Forms\\frmRegistrarProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:04:48.054Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmRegistrarProductoCmd.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmRegistrarProductoCmd.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Forms\\frmRegistrarProductoCmd.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmRegistrarProductoCmd.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Laboratorio3Inventario\\Forms\\frmRegistrarProductoCmd.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:29:55.487Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmRegistrarProductoCmd.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmRegistrarProductoCmd.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Forms\\frmRegistrarProductoCmd.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmRegistrarProductoCmd.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Forms\\frmRegistrarProductoCmd.cs",
+              "ViewState": "AgIAAFQAAACAZmZmZqYmwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:40:45.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmLogin.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Forms\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Laboratorio3Inventario\\Forms\\frmLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:54:56.483Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Data\\ProductoRepository.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Data\\ProductoRepository.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Data\\ProductoRepository.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Data\\ProductoRepository.cs",
+              "ViewState": "AgIAABgAAAAgzMzMzAwnwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:51:33.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Models\\Producto.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Models\\Producto.cs",
+              "ViewState": "AgIAAAIAAABgZmZmZiYwwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:58:05.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Program.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Program.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Program.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:45:20.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Models\\Usuario.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:51:07.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Encriptador.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Helpers\\Encriptador.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Helpers\\Encriptador.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Helpers\\Encriptador.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Helpers\\Encriptador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:06:40.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmLogin.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Forms\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Forms\\frmLogin.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Forms\\frmLogin.cs",
+              "ViewState": "AgIAABgAAABAZ2ZmZqYgwCAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:22:21.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Data\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Data\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Data\\DbConnectionFactory.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Data\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:35:29.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\App.config",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\App.config",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\App.config",
+              "RelativeToolTip": "Laboratorio3Inventario\\App.config",
+              "ViewState": "AgIAACkAAADAMjMzM7MTwD0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-17T11:29:59.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Data\\Repository.cs",
+              "RelativeDocumentMoniker": "Laboratorio3Inventario\\Data\\Repository.cs",
+              "ToolTip": "C:\\Users\\alex\\Documents\\cosas\\univo\\poe\\laboratorio\\laboratorio 3\\Laboratorio3Inventario\\Laboratorio3Inventario\\Data\\Repository.cs",
+              "RelativeToolTip": "Laboratorio3Inventario\\Data\\Repository.cs",
+              "ViewState": "AgIAACIAAAAAKjMzMzPzvwYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:07:23.014Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
